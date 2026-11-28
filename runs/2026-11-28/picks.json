@@ -1,0 +1,8 @@
+{
+  "summary": "Toàn bộ 10 mã theo dõi đều giảm trong 30 ngày qua, Return bình quân nhóm ở mức giảm sâu.",
+  "picks": [
+    {"ticker": "VIC", "reason": "Return cao nhất trong nhóm top dù vẫn giảm, nhờ mức giảm nhẹ hơn các mã còn lại. Biến động cao nhất trong ba mã top và khối lượng gần đây thấp hơn bình thường, cho thấy dòng tiền chưa quay lại rõ rệt."},
+    {"ticker": "HPG", "reason": "Đứng thứ hai về Return trong nhóm top, mức giảm vừa phải hơn phần lớn các mã khác. Biến động ở mức trung bình trong nhóm top, khối lượng gần đây thấp hơn bình thường, xu hướng vẫn đi xuống."},
+    {"ticker": "VHM", "reason": "Return thấp nhất trong ba mã top nhưng vẫn tốt hơn nhóm watch và avoid. Đây là mã có biến động thấp nhất trong nhóm top, dù khối lượng gần đây cũng thấp hơn bình thường và xu hướng còn giảm."}
+  ]
+}
