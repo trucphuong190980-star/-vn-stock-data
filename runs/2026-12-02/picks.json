@@ -1,0 +1,17 @@
+{
+  "summary": "Nhóm 10 mã nghiêng về giảm trong 30 ngày qua, Return bình quân âm, không mã nào tăng, một nửa giảm và một nửa đi ngang.",
+  "picks": [
+    {
+      "ticker": "TCB",
+      "reason": "Đứng đầu nhóm theo Return trong khi phần lớn thị trường giảm, xu hướng đi ngang chứ không bứt phá. Khối lượng gần đây cao hơn bình thường, cho thấy sự quan tâm giao dịch tăng lên so với mặt bằng cửa sổ."
+    },
+    {
+      "ticker": "MSN",
+      "reason": "Giữ vị trí thứ hai với Return gần như đứng yên, biến động thấp hơn hẳn các mã khác trong nhóm. Khối lượng giao dịch sát mức bình thường, xu hướng đi ngang ổn định."
+    },
+    {
+      "ticker": "MBB",
+      "reason": "Đứng thứ ba nhóm nhờ mức giảm nhẹ hơn nhiều mã khác, dù Return đã chuyển âm. Biến động thấp nhất trong top, khối lượng giao dịch quanh mức bình thường, xu hướng vẫn đi ngang."
+    }
+  ]
+}
