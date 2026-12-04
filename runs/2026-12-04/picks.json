@@ -1,0 +1,8 @@
+{
+  "summary": "Cả nhóm 10 mã nghiêng về giảm trong 30 ngày qua, không mã nào tăng, nên các mã đứng đầu chỉ là giảm ít nhất so với mặt bằng.",
+  "picks": [
+    {"ticker": "TCB", "reason": "Đứng đầu nhóm nhờ mức giảm nhẹ nhất trong cửa sổ, xu hướng đi ngang chứ không nghiêng xuống rõ như các mã khác. Biến động thuộc nhóm cao hơn trong top nhưng khối lượng gần đây cao hơn bình thường, cho thấy dòng tiền vẫn chú ý tới mã này."},
+    {"ticker": "VIC", "reason": "Giảm nhiều hơn TCB nhưng vẫn giữ xu hướng đi ngang, không rơi vào nhóm giảm rõ. Biến động ở mức trung bình trong top và khối lượng gần sát mức bình thường của cửa sổ."},
+    {"ticker": "MBB", "reason": "Mức giảm trong cửa sổ thấp hơn VIC nhưng biến động thấp nhất trong ba mã đầu, nên mức độ dao động quanh xu hướng đi ngang nhẹ hơn. Khối lượng gần đây nhích lên so với bình thường."}
+  ]
+}
