@@ -1,0 +1,17 @@
+{
+  "summary": "Nhóm 10 mã nghiêng về giảm trong 30 ngày qua, đa số mã đi xuống hoặc đi ngang, chỉ VIC giữ được Return dương.",
+  "picks": [
+    {
+      "ticker": "VIC",
+      "reason": "Đứng đầu nhóm vì là mã duy nhất giữ được Return dương trong cửa sổ, trong khi biến động không thấp hơn các mã top khác. Xu hướng đi ngang, khối lượng gần đây cao hơn bình thường một chút."
+    },
+    {
+      "ticker": "TCB",
+      "reason": "Return đứng thứ hai nhóm nhưng vẫn âm, đi kèm biến động cao nhất trong ba mã top và khối lượng tăng khá rõ so với bình thường. Xu hướng đi ngang, chưa cho thấy một chiều rõ ràng."
+    },
+    {
+      "ticker": "VNM",
+      "reason": "Return đứng thứ ba, mức giảm gần tương đương TCB nhưng biến động thấp nhất trong ba mã top. Khối lượng ở mức gần bình thường, xu hướng đi ngang."
+    }
+  ]
+}
