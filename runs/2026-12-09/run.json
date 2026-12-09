@@ -1,0 +1,35 @@
+{
+  "run_id": "2026-12-09",
+  "workflow": "vn-stock-daily-brief",
+  "status": "needs_review",
+  "data_date": "2026-12-07",
+  "started_at": "2026-12-09T19:14:07+07:00",
+  "updated_at": "2026-12-09T19:14:07+07:00",
+  "accepted": false,
+  "steps": [
+    {
+      "step": "check",
+      "who": "SCRIPT",
+      "status": "stop",
+      "note": "Có cờ nặng: dừng trước khi phân tích, chờ người kiểm."
+    },
+    {
+      "step": "analyze",
+      "who": "AI",
+      "status": "not_run"
+    },
+    {
+      "step": "report",
+      "who": "SCRIPT",
+      "status": "not_run"
+    }
+  ],
+  "flags": [
+    {
+      "level": "hard",
+      "code": "big_move",
+      "detail": "BID: đổi giá -16.8% phiên 2026-12-07, vượt ngưỡng 15% (lỗi nguồn hoặc chia tách?)"
+    }
+  ],
+  "outputs": []
+}
