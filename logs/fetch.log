@@ -530,3 +530,25 @@
 2026-12-29 18:28:39,012 [INFO] MSN: ✓ 2 dòng
 2026-12-29 18:28:40,203 [INFO] BID: ✓ 2 dòng
 2026-12-29 18:28:40,203 [INFO] === Xong: 10/10 tickers | 20 dòng mới ===
+2026-12-30 23:05:47,340 [INFO] Fetch từ 2026-12-29 → 2026-12-29
+2026-12-30 23:05:47,607 [WARNING] VCB: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:47,607 [WARNING] VCB: Không có data trong khoảng này
+2026-12-30 23:05:48,697 [WARNING] VIC: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:48,698 [WARNING] VIC: Không có data trong khoảng này
+2026-12-30 23:05:49,787 [WARNING] VHM: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:49,787 [WARNING] VHM: Không có data trong khoảng này
+2026-12-30 23:05:50,897 [WARNING] HPG: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:50,897 [WARNING] HPG: Không có data trong khoảng này
+2026-12-30 23:05:51,994 [WARNING] TCB: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:51,994 [WARNING] TCB: Không có data trong khoảng này
+2026-12-30 23:05:53,094 [WARNING] MBB: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:53,094 [WARNING] MBB: Không có data trong khoảng này
+2026-12-30 23:05:54,199 [WARNING] VNM: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:54,199 [WARNING] VNM: Không có data trong khoảng này
+2026-12-30 23:05:55,302 [WARNING] FPT: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:55,303 [WARNING] FPT: Không có data trong khoảng này
+2026-12-30 23:05:56,393 [WARNING] MSN: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:56,393 [WARNING] MSN: Không có data trong khoảng này
+2026-12-30 23:05:57,490 [WARNING] BID: bỏ 1 ngày khối lượng 0: 2026-12-29
+2026-12-30 23:05:57,490 [WARNING] BID: Không có data trong khoảng này
+2026-12-30 23:05:57,490 [INFO] === Xong: 0/10 tickers | 0 dòng mới ===
